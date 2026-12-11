@@ -24,7 +24,7 @@ html,body{height:100%;overflow:hidden;font-family:'Noto Serif TC',Georgia,serif;
 
 /* ── SCREENS ── */
 .screen{
-  position:fixed;inset:0 0 calc(var(--nav-h) + var(--safe-bot)) 0;
+  position:fixed;inset:var(--portfolio-bar-height) 0 calc(var(--nav-h) + var(--safe-bot)) 0;
   overflow-y:auto;overflow-x:hidden;
   background:var(--cream);
   transform:translateX(100%);
@@ -179,8 +179,16 @@ html,body{height:100%;overflow:hidden;font-family:'Noto Serif TC',Georgia,serif;
 /* PREP section headings */
 .prep-sec{padding:.9rem .85rem .35rem;font-size:.65rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 </style>
+
+  <link rel="stylesheet" href="../assets/portfolio/theme.css">
 </head>
 <body>
+  <div class="portfolio-header">
+    <nav class="portfolio-bar" aria-label="作品集導覽">
+      <a class="portfolio-back" href="../"><span aria-hidden="true">←</span> 作品集</a>
+    </nav>
+  </div>
+
 
 <!-- ══ SCREEN: 準備 ══ -->
 <div class="screen active" id="screen-prep">

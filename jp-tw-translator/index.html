@@ -51,7 +51,7 @@
     body {
       min-height: 100vh;
       display: grid;
-      grid-template-rows: auto auto 1fr auto auto;
+      grid-template-rows: auto auto auto 1fr auto auto;
     }
 
     h1, h2 {
@@ -642,8 +642,16 @@
       .empty-glyph { font-size: 72px; }
     }
   </style>
+
+  <link rel="stylesheet" href="../assets/portfolio/theme.css">
 </head>
 <body>
+  <div class="portfolio-header">
+    <nav class="portfolio-bar" aria-label="作品集導覽">
+      <a class="portfolio-back" href="../"><span aria-hidden="true">←</span> 作品集</a>
+    </nav>
+  </div>
+
   <header>
     <h1>台日會議即時口譯</h1>
     <div id="volume-bar" aria-label="麥克風音量">

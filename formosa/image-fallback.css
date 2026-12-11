@@ -1,0 +1,11 @@
+/* Keep unavailable images visible and centered in the existing card frames. */
+.img-content > img[data-image-fallback] {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 20px;
+  object-fit: scale-down;
+  background: #edf2ef;
+}
