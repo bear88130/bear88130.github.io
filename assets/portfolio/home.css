@@ -67,17 +67,13 @@
 
 .intro-portrait {
   justify-self: end;
-  display: block;
   width: 100%;
   padding: 9px;
   border: 1px solid var(--portfolio-border);
   border-radius: 25px;
   background: var(--portfolio-surface);
-  color: var(--portfolio-text);
-  text-decoration: none;
   box-shadow: 0 18px 38px -28px #10132b80;
 }
-.intro-portrait:hover { border-color: var(--portfolio-accent); }
 .intro-portrait img {
   display: block;
   width: 100%;
@@ -88,15 +84,6 @@
   border-radius: 17px;
   background: var(--portfolio-accent-soft);
 }
-.portrait-caption {
-  display: flex;
-  justify-content: space-between;
-  gap: 8px;
-  padding: 8px 6px 3px;
-  font-size: 0.875rem;
-  font-weight: 700;
-}
-.portrait-caption span { color: var(--portfolio-accent); }
 
 .home-section { margin-bottom: clamp(44px, 7vw, 78px); }
 .home-section .section-title {
@@ -194,9 +181,8 @@
 
 @media (max-width: 640px) {
   .intro { grid-template-columns: 1fr; gap: 16px; }
-  .intro-portrait { grid-row: 1; justify-self: start; display: flex; align-items: center; width: fit-content; padding: 5px; border-radius: 17px; }
-  .intro-portrait img { width: 92px; border-radius: 12px; }
-  .portrait-caption { padding: 4px 10px; }
+  .intro-portrait { grid-row: 1; justify-self: start; width: 104px; padding: 5px; border-radius: 17px; }
+  .intro-portrait img { border-radius: 12px; }
   .intro h1 { font-size: clamp(2.65rem, 10vw, 3.5rem); }
   .intro .intro-role { margin-top: 7px; }
   .intro-actions { margin-top: 18px; }
